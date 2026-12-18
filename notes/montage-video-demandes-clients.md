@@ -11,6 +11,7 @@ Un système automatique pour aider à faire du montage vidéo pour des clients. 
 3. Animation à mettre dans la vidéo : le client la choisit.
 4. Toutes les autres informations nécessaires sur les besoins de la vidéo.
 5. Exemples de vidéos vues sur Instagram ou TikTok : le client envoie le lien ou la vidéo.
+6. Format de publication : post, réel ou story. Le format fixe la durée visée (voir ci-dessous).
 
 ## Canal
 Tout est centralisé sur WhatsApp Business, via un catalogue.
@@ -32,3 +33,9 @@ Une même vidéo peut mélanger le français et le darija.
 - Un mot français : sous-titre et surlignage de gauche à droite.
 - Ne jamais mélanger les deux sens. Exemple de bug à éviter : un surlignage de gauche à droite sur du texte arabe.
 - À vérifier sur le serveur : aujourd'hui, le surlignage vérifié est celui du darija, de droite à gauche. Le comportement sur le français et sur les phrases mixtes n'est pas confirmé.
+
+## Durée selon le format (ajout)
+La limite actuelle du robot est de 5 minutes, ce qui est long pour des posts, des réels ou des stories. La durée devient donc un critère du questionnaire client.
+- Question au client : quel format (post, réel, story) et quelle durée visée.
+- Repères donnés pendant l'appel, à confirmer : réels jusqu'à 3 minutes, mais les plus efficaces font souvent 15 à 90 secondes ; stories découpées en tranches d'environ 1 minute.
+- À décider : une durée maximale par format, appliquée par le robot à la place du plafond unique de 5 minutes.
