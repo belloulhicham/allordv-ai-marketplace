@@ -23,3 +23,12 @@ Ne jamais afficher les clés. Ne jamais utiliser le numéro partagé 21262522099
 
 ## Reste ouvert
 Le document projet que l'utilisateur doit consulter pourra préciser ou corriger cette liste.
+
+## Exigence importante : transcription et sous-titres bilingues (ajout)
+Une même vidéo peut mélanger le français et le darija.
+- La transcription doit gérer les deux langues dans la même vidéo.
+- Chaque mot ou segment est détecté dans sa langue.
+- Un mot arabe : sous-titre et surlignage de droite à gauche.
+- Un mot français : sous-titre et surlignage de gauche à droite.
+- Ne jamais mélanger les deux sens. Exemple de bug à éviter : un surlignage de gauche à droite sur du texte arabe.
+- À vérifier sur le serveur : aujourd'hui, le surlignage vérifié est celui du darija, de droite à gauche. Le comportement sur le français et sur les phrases mixtes n'est pas confirmé.
