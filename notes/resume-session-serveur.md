@@ -14,7 +14,7 @@ Flux visé : message WhatsApp Business -> lien vers la page vitrine Atlasaas (la
 5. Durée : 90 s par défaut, plafond 5 min (le plafond actuel du code est de 5 min : le garder, ajouter le choix par fiche).
 6. Hébergement : la page vitrine d'un compte Atlasaas (CRM IA de l'utilisateur, fait avec Claude Code). Le code d'Atlasaas n'est pas dans la session qui a préparé ce résumé.
 
-7. Paiement : le client paie AVANT le montage. Le robot ne démarre qu'après confirmation du paiement. Pas de carte bancaire : virement bancaire ou transfert d'argent en agence (Cash Plus, Wafacash, etc.). Confirmation manuelle proposée : le client envoie une preuve de paiement, l'utilisateur la vérifie et valide la commande (bouton ou message), puis le robot démarre. Tarifs et coordonnées de paiement : non décidés.
+7. Paiement : le client paie AVANT le montage. Le robot ne démarre qu'après confirmation du paiement. Pas de carte bancaire : virement bancaire ou transfert d'argent en agence (Cash Plus, Wafacash, etc.). Confirmation manuelle proposée : le client envoie une preuve de paiement (capture d'écran du virement, ou photo du reçu de transfert en agence), l'utilisateur la vérifie et valide la commande (bouton ou message), puis le robot démarre. Tarifs et coordonnées de paiement : non décidés.
 
 ## À faire côté serveur, dans l'ordre
 1. Lire la mémoire du projet et le code de `montage-bot` ; écrire le trajet exact d'une vidéo, fichier par fichier.

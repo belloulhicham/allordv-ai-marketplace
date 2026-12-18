@@ -89,3 +89,8 @@ Reste à décider : moyen de paiement (virement, carte, lien de paiement, paieme
 Pas de paiement par carte bancaire. Le client paie par virement bancaire, ou par transfert d'argent dans une agence (Cash Plus, Wafacash, etc.).
 Conséquence proposée, à valider par l'utilisateur : ces paiements ne se confirment pas automatiquement. Le client envoie une preuve de paiement (photo du reçu ou du virement) sur la page ou sur WhatsApp, l'utilisateur la vérifie, puis valide la commande, et seulement alors le robot démarre le montage.
 À définir : coordonnées à afficher au client (RIB, nom et numéro pour le transfert), tarifs, et où la validation se fait (Atlasaas ou un message WhatsApp).
+
+## Preuve de paiement (décision)
+- Paiement par virement : le client envoie une capture d'écran du virement.
+- Paiement par transfert en agence (Cash Plus, Wafacash, etc.) : le client envoie une photo du reçu de transfert.
+La page de commande a une étape « Paiement » avant le récapitulatif : tarif, choix virement ou transfert, coordonnées à afficher (à définir), et envoi de la preuve. Le montage commence après vérification et validation par l'utilisateur.
