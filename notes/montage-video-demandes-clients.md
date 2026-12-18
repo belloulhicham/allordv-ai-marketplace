@@ -78,5 +78,5 @@ Durée maximale par défaut d'une vidéo : 90 secondes, à la place du plafond d
 
 ## Durée : choix multiple de 15 s à 5 min (décision)
 Le client choisit la durée dans une liste : 15 s, 30 s, 60 s, 90 s, 2 min, 3 min, 5 min. 90 s est présélectionné. Cela remplace la durée fixée par format. Si la vidéo est une pub et dépasse 90 s, la page prévient le client (limite Instagram indiquée par l'utilisateur, à vérifier).
-Maquette (contenu validé, design à refaire dans Atlasaas) : https://claude.ai/artifact/FfaaSPjeTdwd4V28B1ys8x
+Maquette (contenu validé, design à refaire dans Atlasaas) : https://claude.ai/artifact/FfaaSPjeTdwd4V28B1ys8x. Style de la maquette actuelle : noir et orange, mobile d'abord, inspiré de NextFrame (couleurs) et CreatorFlow (cartes mobiles). Sections : en-tête, exemples de montages (vignettes verticales), comment ça marche en 4 étapes, choix tactiles, envoi et récapitulatif, FAQ. Emplacements vides à remplir par l'utilisateur : logo, vidéos d'exemple, délai, retouches, tarifs. Le bouton d'envoi est une simulation. Le design final sera adapté au style d'Atlasaas.
 Le plafond du robot reste donc 5 minutes, avec 90 s par défaut.
