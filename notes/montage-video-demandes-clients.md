@@ -98,3 +98,15 @@ La page de commande a une étape « Paiement » avant le récapitulatif : tarif,
 ## Démarrage du montage (décision, remplace la validation manuelle proposée plus haut)
 Le reçu remis par l'agence (Cash Plus, Wafacash ou autre) ou la capture du virement est joint par le client sur la plateforme. Dès que la preuve est jointe, le traitement peut commencer : pas de validation manuelle préalable.
 Point d'attention : sans vérification, une fausse preuve déclenche un montage. À décider : garder la preuve avec la commande pour contrôle après coup, et vérifier les paiements régulièrement.
+
+## Vérification de la preuve par IA (décision)
+Quand le client joint sa preuve, une IA vérifie automatiquement que c'est bien une capture de virement ou un reçu de transfert, avant de lancer le montage.
+Contrôles proposés (à valider) :
+- le document est bien un reçu ou un virement, pas une autre image ;
+- le montant correspond au tarif de la commande ;
+- le bénéficiaire (nom, numéro ou RIB) correspond aux coordonnées affichées ;
+- la date est récente ;
+- la même preuve n'a pas déjà servi pour une autre commande (comparaison d'une empreinte de l'image).
+Si la preuve est refusée ou douteuse : le montage ne démarre pas, le client reçoit un message clair pour renvoyer une meilleure image, et l'utilisateur est prévenu.
+Limite à garder en tête : l'IA lit l'image, elle ne contacte pas la banque ni l'agence. Une image falsifiée peut passer. Conserver chaque preuve pour contrôle après coup.
+Outil : Gemini est déjà utilisé dans le montage (clé dans .env) ; à confirmer côté serveur s'il convient ou si un autre modèle est préférable. Tout service payant nécessite l'accord de l'utilisateur.
