@@ -84,3 +84,8 @@ Le plafond du robot reste donc 5 minutes, avec 90 s par défaut.
 ## Paiement (décision)
 Le client paie avant le montage. Le robot ne démarre le montage qu'une fois le paiement confirmé.
 Reste à décider : moyen de paiement (virement, carte, lien de paiement, paiement à distance ou autre), tarifs, et où le paiement est géré (Atlasaas, si la plateforme le permet). Aucun achat ni service payant ne doit être mis en place sans l'accord de l'utilisateur.
+
+## Moyens de paiement (décision)
+Pas de paiement par carte bancaire. Le client paie par virement bancaire, ou par transfert d'argent dans une agence (Cash Plus, Wafacash, etc.).
+Conséquence proposée, à valider par l'utilisateur : ces paiements ne se confirment pas automatiquement. Le client envoie une preuve de paiement (photo du reçu ou du virement) sur la page ou sur WhatsApp, l'utilisateur la vérifie, puis valide la commande, et seulement alors le robot démarre le montage.
+À définir : coordonnées à afficher au client (RIB, nom et numéro pour le transfert), tarifs, et où la validation se fait (Atlasaas ou un message WhatsApp).
