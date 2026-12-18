@@ -43,3 +43,9 @@ La limite actuelle du robot est de 5 minutes, ce qui est long pour des posts, de
 ## Phrase mixte darija + français (décision)
 Une même phrase contient les deux langues. Elle reste sur une seule ligne, découpée en blocs par langue : chaque bloc garde son propre sens (arabe de droite à gauche, français de gauche à droite), et le surlignage suit le sens du mot en cours.
 À confirmer avec l'utilisateur : ordre d'affichage des blocs dans la ligne.
+
+## Simplification du surlignage (décision, remplace les règles de sens ci-dessus)
+Le surlignage ne dépend plus d'un sens de lecture. On surligne simplement le mot au moment où il est prononcé (exemple : dès qu'on dit « produit », le mot « produit » est surligné), quelle que soit la langue.
+- Plus de logique « droite à gauche / gauche à droite » pour le surlignage.
+- Le sens d'écriture ne sert plus qu'à l'affichage du texte dans la ligne (arabe et français sont gérés par le moteur de texte).
+- À vérifier sur le serveur : que le mot surligné correspond bien au mot dit, y compris dans une phrase mixte.
