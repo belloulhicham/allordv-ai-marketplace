@@ -49,3 +49,8 @@ Le surlignage ne dépend plus d'un sens de lecture. On surligne simplement le mo
 - Plus de logique « droite à gauche / gauche à droite » pour le surlignage.
 - Le sens d'écriture ne sert plus qu'à l'affichage du texte dans la ligne (arabe et français sont gérés par le moteur de texte).
 - À vérifier sur le serveur : que le mot surligné correspond bien au mot dit, y compris dans une phrase mixte.
+
+## Durée maximale par défaut (décision)
+Durée maximale par défaut d'une vidéo : 90 secondes, à la place du plafond de 5 minutes. Raison : pour booster un réel, 90 secondes est le maximum visé.
+- Le questionnaire client garde la question du format (post, réel, story) et de la durée visée.
+- À décider plus tard : une durée plus courte pour les stories, et ce que fait le robot si la vidéo reçue dépasse 90 secondes (refus, ou avertissement puis montage).
