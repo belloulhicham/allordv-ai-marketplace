@@ -30,6 +30,6 @@ Flux visé : message WhatsApp Business -> lien vers la page vitrine Atlasaas (la
 - Une seule action claire à la fois, simple, en précisant où l'exécuter.
 
 ## Questions encore ouvertes
-- Quel numéro WhatsApp Business reçoit les clients ? (ni le numéro partagé, ni forcément celui de l'utilisateur)
+- Numéro WhatsApp Business des clients : celui d'Atlasaas (décision de l'utilisateur). Les chiffres ne sont pas connus de la session qui a préparé ce résumé : la session du serveur les lit dans sa mémoire ou les demande. Ce n'est PAS le numéro partagé 212625220999. Vérifier aussi si ce numéro est déjà relié à une autre instance Evolution avant d'y relier le robot.
 - Durée maximale pour les stories ; que fait le robot si la durée de la vidéo dépasse celle choisie.
 - Style de sous-titres (1 à 8) et avis sur la version 13 : toujours en attente de réponse.
