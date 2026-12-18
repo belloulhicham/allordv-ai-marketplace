@@ -14,13 +14,16 @@ Flux visé : message WhatsApp Business -> lien vers la page vitrine Atlasaas (la
 5. Durée : 90 s par défaut, plafond 5 min (le plafond actuel du code est de 5 min : le garder, ajouter le choix par fiche).
 6. Hébergement : la page vitrine d'un compte Atlasaas (CRM IA de l'utilisateur, fait avec Claude Code). Le code d'Atlasaas n'est pas dans la session qui a préparé ce résumé.
 
+7. Paiement : le client paie AVANT le montage. Le robot ne démarre qu'après confirmation du paiement. Moyen de paiement et tarifs : non décidés.
+
 ## À faire côté serveur, dans l'ordre
 1. Lire la mémoire du projet et le code de `montage-bot` ; écrire le trajet exact d'une vidéo, fichier par fichier.
 2. Dans Atlasaas : vérifier que la page vitrine accepte du code personnalisé (HTML/JS) et l'envoi de fichiers ; décider où la fiche de commande est stockée.
 3. Définir comment la fiche arrive au robot (appel web authentifié vers le serveur de montage ; aucune clé dans la page).
 4. Adapter le robot : accepter les vidéos de clients (aujourd'hui, uniquement celles de l'utilisateur), appliquer les choix de la fiche (police, animation, durée, format), renvoyer la vidéo au client.
 5. Gérer les sous-titres mixtes darija + français.
-6. Test réel avec une vidéo d'environ une minute.
+6. Paiement : vérifier si Atlasaas gère déjà des paiements ou des factures ; proposer les options à l'utilisateur (sans rien activer ni acheter sans son accord) ; faire passer la fiche au robot seulement une fois le paiement confirmé.
+7. Test réel avec une vidéo d'environ une minute.
 
 ## Règles à respecter
 - Ne jamais afficher les clés (ElevenLabs, Gemini, Pixabay, Evolution) ; elles restent dans .env.
