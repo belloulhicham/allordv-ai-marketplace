@@ -54,3 +54,9 @@ Le surlignage ne dépend plus d'un sens de lecture. On surligne simplement le mo
 Durée maximale par défaut d'une vidéo : 90 secondes, à la place du plafond de 5 minutes. Raison : pour booster un réel, 90 secondes est le maximum visé.
 - Le questionnaire client garde la question du format (post, réel, story) et de la durée visée.
 - À décider plus tard : une durée plus courte pour les stories, et ce que fait le robot si la vidéo reçue dépasse 90 secondes (refus, ou avertissement puis montage).
+
+## Durée : 90 s par défaut, modifiable selon le client (précision)
+- 90 secondes est la valeur par défaut, pas une limite fixe : elle peut être augmentée si le client le demande.
+- Le questionnaire demande la raison de la vidéo (publication organique, pub, etc.).
+- Si la vidéo sert à de la publicité, le client est informé que sur Instagram la durée maximale est de 90 secondes (information donnée par l'utilisateur, à vérifier selon le format et le type de pub).
+- Le robot applique donc 90 s par défaut et accepte une durée plus longue quand la fiche client l'indique.
