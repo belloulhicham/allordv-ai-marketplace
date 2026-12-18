@@ -60,3 +60,11 @@ Durée maximale par défaut d'une vidéo : 90 secondes, à la place du plafond d
 - Le questionnaire demande la raison de la vidéo (publication organique, pub, etc.).
 - Si la vidéo sert à de la publicité, le client est informé que sur Instagram la durée maximale est de 90 secondes (information donnée par l'utilisateur, à vérifier selon le format et le type de pub).
 - Le robot applique donc 90 s par défaut et accepte une durée plus longue quand la fiche client l'indique.
+
+## Changement de direction : interface visuelle à la place d'un questionnaire (décision)
+À l'origine, l'utilisateur ne voulait pas d'un questionnaire. Il veut une interface visuelle où le client voit les modèles de vidéos possibles et choisit en cliquant ou en touchant (mobile et tablette).
+- Le client voit : les modèles de vidéo (face caméra, split screen, clonage), les polices de sous-titres, les animations, les photos, les bulles, etc.
+- Il choisit en touchant ce qu'il veut, sans répondre à des questions écrites.
+- Les 7 critères de la liste précédente deviennent des blocs de choix dans l'interface : type de vidéo, police, animation, format (post, réel, story), durée (90 s par défaut), raison de la vidéo (avec l'avertissement pub), et exemples (lien ou vidéo à envoyer).
+- WhatsApp Business reste le canal d'entrée : le client reçoit un lien vers l'interface, puis la fiche choisie arrive au robot.
+- À décider : où l'interface est hébergée et comment la fiche est transmise au robot.
