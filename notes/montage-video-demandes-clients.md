@@ -68,3 +68,10 @@ Durée maximale par défaut d'une vidéo : 90 secondes, à la place du plafond d
 - Les 7 critères de la liste précédente deviennent des blocs de choix dans l'interface : type de vidéo, police, animation, format (post, réel, story), durée (90 s par défaut), raison de la vidéo (avec l'avertissement pub), et exemples (lien ou vidéo à envoyer).
 - WhatsApp Business reste le canal d'entrée : le client reçoit un lien vers l'interface, puis la fiche choisie arrive au robot.
 - À décider : où l'interface est hébergée et comment la fiche est transmise au robot.
+
+## Hébergement : page vitrine Atlasaas CRM (décision)
+- Atlasaas est le CRM IA de l'utilisateur pour les PME, construit avec Claude Code. Son code n'est pas dans cette session : la mise en place se fait depuis la session qui y a accès.
+- Chaque compte Atlasaas peut créer une page vitrine. L'utilisateur veut l'utiliser comme landing page de son offre de montage vidéo, avec l'interface de choix visuelle et tactile, et si possible le traitement de la commande.
+- Flux visé : lien WhatsApp Business -> page vitrine (offre + choix tactiles + envoi de la vidéo et des exemples) -> fiche de commande enregistrée dans Atlasaas -> transmise au robot de montage -> vidéo finie renvoyée sur WhatsApp.
+- À vérifier dans le code d'Atlasaas : la page vitrine accepte-t-elle du code personnalisé (HTML/JS) et l'envoi de fichiers ? Où la fiche est-elle stockée ? Comment le robot la reçoit-il (appel web vers le serveur de montage) ?
+- Règles : ne pas relier le robot au numéro partagé 212625220999 ; ne jamais exposer les clés dans la page.
