@@ -94,3 +94,7 @@ Conséquence proposée, à valider par l'utilisateur : ces paiements ne se confi
 - Paiement par virement : le client envoie une capture d'écran du virement.
 - Paiement par transfert en agence (Cash Plus, Wafacash, etc.) : le client envoie une photo du reçu de transfert.
 La page de commande a une étape « Paiement » avant le récapitulatif : tarif, choix virement ou transfert, coordonnées à afficher (à définir), et envoi de la preuve. Le montage commence après vérification et validation par l'utilisateur.
+
+## Démarrage du montage (décision, remplace la validation manuelle proposée plus haut)
+Le reçu remis par l'agence (Cash Plus, Wafacash ou autre) ou la capture du virement est joint par le client sur la plateforme. Dès que la preuve est jointe, le traitement peut commencer : pas de validation manuelle préalable.
+Point d'attention : sans vérification, une fausse preuve déclenche un montage. À décider : garder la preuve avec la commande pour contrôle après coup, et vérifier les paiements régulièrement.
