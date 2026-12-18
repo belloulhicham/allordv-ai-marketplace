@@ -39,3 +39,7 @@ La limite actuelle du robot est de 5 minutes, ce qui est long pour des posts, de
 - Question au client : quel format (post, réel, story) et quelle durée visée.
 - Repères donnés pendant l'appel, à confirmer : réels jusqu'à 3 minutes, mais les plus efficaces font souvent 15 à 90 secondes ; stories découpées en tranches d'environ 1 minute.
 - À décider : une durée maximale par format, appliquée par le robot à la place du plafond unique de 5 minutes.
+
+## Phrase mixte darija + français (décision)
+Une même phrase contient les deux langues. Elle reste sur une seule ligne, découpée en blocs par langue : chaque bloc garde son propre sens (arabe de droite à gauche, français de gauche à droite), et le surlignage suit le sens du mot en cours.
+À confirmer avec l'utilisateur : ordre d'affichage des blocs dans la ligne.
