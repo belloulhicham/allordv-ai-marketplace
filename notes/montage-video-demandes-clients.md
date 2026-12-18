@@ -1,0 +1,25 @@
+# Montage vidéo : système de demandes clients (note du 2026-12-18)
+
+Source : description orale de l'utilisateur pendant un appel vocal, puis confirmée par écrit ("enregistre tout ça"). Document projet à venir, à fusionner ensuite.
+
+## Objectif
+Un système automatique pour aider à faire du montage vidéo pour des clients. Le client envoie une demande avec toutes les informations nécessaires. Il veut une vidéo pour Instagram ou ses réseaux sociaux.
+
+## Informations à recueillir auprès du client
+1. Type de vidéo : la personne face caméra, split screen, clonage, etc.
+2. Sous-titres : le client choisit la police, si la vidéo est sous-titrée.
+3. Animation à mettre dans la vidéo : le client la choisit.
+4. Toutes les autres informations nécessaires sur les besoins de la vidéo.
+5. Exemples de vidéos vues sur Instagram ou TikTok : le client envoie le lien ou la vidéo.
+
+## Canal
+Tout est centralisé sur WhatsApp Business, via un catalogue.
+
+## Lien avec le projet existant
+Ce système vient en amont du robot de montage décrit dans le résumé « Montage vidéo automatique » (/home/ecommerce/montage-video/, PM2 montage-bot). Il n'est pas encore relié à ce robot.
+
+## Règles rappelées
+Ne jamais afficher les clés. Ne jamais utiliser le numéro partagé 212625220999. Ne pas toucher aux instances Evolution allordv, Allordv et sallattente. Demander l'accord avant tout achat.
+
+## Reste ouvert
+Le document projet que l'utilisateur doit consulter pourra préciser ou corriger cette liste.
