@@ -75,3 +75,8 @@ Durée maximale par défaut d'une vidéo : 90 secondes, à la place du plafond d
 - Flux visé : lien WhatsApp Business -> page vitrine (offre + choix tactiles + envoi de la vidéo et des exemples) -> fiche de commande enregistrée dans Atlasaas -> transmise au robot de montage -> vidéo finie renvoyée sur WhatsApp.
 - À vérifier dans le code d'Atlasaas : la page vitrine accepte-t-elle du code personnalisé (HTML/JS) et l'envoi de fichiers ? Où la fiche est-elle stockée ? Comment le robot la reçoit-il (appel web vers le serveur de montage) ?
 - Règles : ne pas relier le robot au numéro partagé 212625220999 ; ne jamais exposer les clés dans la page.
+
+## Durée : choix multiple de 15 s à 5 min (décision)
+Le client choisit la durée dans une liste : 15 s, 30 s, 60 s, 90 s, 2 min, 3 min, 5 min. 90 s est présélectionné. Cela remplace la durée fixée par format. Si la vidéo est une pub et dépasse 90 s, la page prévient le client (limite Instagram indiquée par l'utilisateur, à vérifier).
+Maquette (contenu validé, design à refaire dans Atlasaas) : https://claude.ai/artifact/FfaaSPjeTdwd4V28B1ys8x
+Le plafond du robot reste donc 5 minutes, avec 90 s par défaut.
