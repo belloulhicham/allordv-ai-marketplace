@@ -110,3 +110,11 @@ Contrôles proposés (à valider) :
 Si la preuve est refusée ou douteuse : le montage ne démarre pas, le client reçoit un message clair pour renvoyer une meilleure image, et l'utilisateur est prévenu.
 Limite à garder en tête : l'IA lit l'image, elle ne contacte pas la banque ni l'agence. Une image falsifiée peut passer. Conserver chaque preuve pour contrôle après coup.
 Outil : Gemini est déjà utilisé dans le montage (clé dans .env) ; à confirmer côté serveur s'il convient ou si un autre modèle est préférable. Tout service payant nécessite l'accord de l'utilisateur.
+
+## Lancement : semaine gratuite (décision)
+Pour attirer du trafic, la plateforme est gratuite pendant une semaine, avec une publication boostée.
+- Une seule vidéo gratuite par personne. La personne est reconnue par son numéro WhatsApp (contournable avec un autre numéro : à garder en tête).
+- Chaque montage coûte de l'argent : durée du gratuit à limiter (par exemple durée maximale courte, à décider).
+- Pendant la semaine, récolter les numéros et demander à chaque client combien il paierait.
+- Risque : afflux de messages sur un numéro relié à Evolution (API non officielle), WhatsApp peut le bloquer. Préparer un numéro de secours.
+- Pendant la semaine gratuite, l'étape paiement ne s'applique pas à la première vidéo ; elle reste pour les suivantes.
