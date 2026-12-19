@@ -38,3 +38,8 @@ Flux visé : message WhatsApp Business -> lien vers la page vitrine Atlasaas (la
 - Numéro WhatsApp Business des clients : celui d'Atlasaas (décision de l'utilisateur). Numéro donné par l'utilisateur : 0660204597. Ce n'est PAS le numéro partagé 212625220999. Vérifier aussi si ce numéro est déjà relié à une autre instance Evolution avant d'y relier le robot.
 - Durée maximale pour les stories ; que fait le robot si la durée de la vidéo dépasse celle choisie.
 - Style de sous-titres (1 à 8) et avis sur la version 13 : toujours en attente de réponse.
+
+## Où se trouve Atlasaas (trouvé dans l'historique d'une session de l'utilisateur, à vérifier sur le serveur)
+- Dossier du projet : /home/ecommerce/projects/crm-ia (application web dans /home/ecommerce/projects/crm-ia/web).
+- Page publique d'un compte (page vitrine) : route /p/<identifiant>/vitrine ; composants : web/src/components/PageView.tsx et web/src/components/cockpit/PagePreview.tsx ; routes dans web/src/app/p/.
+- Source : historique de la session « Résumé Atlasaas CRM parrainage ». Cette session cloud n'a pas accès au serveur : vérifier que le dossier existe et que ces fichiers sont à jour avant de s'y fier.
