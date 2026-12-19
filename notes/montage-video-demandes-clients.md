@@ -114,7 +114,7 @@ Outil : Gemini est déjà utilisé dans le montage (clé dans .env) ; à confirm
 ## Lancement : semaine gratuite (décision)
 Pour attirer du trafic, la plateforme est gratuite pendant une semaine, avec une publication boostée.
 - Une seule vidéo gratuite par personne. La personne est reconnue par son numéro WhatsApp (contournable avec un autre numéro : à garder en tête).
-- Chaque montage coûte de l'argent : la vidéo gratuite est limitée à une durée courte : 30 secondes maximum (valeur proposée, à ajuster par l'utilisateur).
+- Chaque montage coûte de l'argent : la vidéo gratuite est limitée à une durée courte : entre 30 et 45 secondes, donc 45 secondes maximum (choix de l'utilisateur : l'essai doit rester utile).
 - Pendant la semaine, récolter les numéros et demander à chaque client combien il paierait.
 - Risque : afflux de messages sur un numéro relié à Evolution (API non officielle), WhatsApp peut le bloquer. Préparer un numéro de secours.
 - Pendant la semaine gratuite, l'étape paiement ne s'applique pas à la première vidéo ; elle reste pour les suivantes.
