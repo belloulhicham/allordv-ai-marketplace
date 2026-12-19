@@ -118,3 +118,10 @@ Pour attirer du trafic, la plateforme est gratuite pendant une semaine, avec une
 - Pendant la semaine, récolter les numéros et demander à chaque client combien il paierait.
 - Risque : afflux de messages sur un numéro relié à Evolution (API non officielle), WhatsApp peut le bloquer. Préparer un numéro de secours.
 - Pendant la semaine gratuite, l'étape paiement ne s'applique pas à la première vidéo ; elle reste pour les suivantes.
+
+## Coût mesuré et durée du lancement (test du 2026-12-19)
+Test réel sur 45 secondes (samples/test.mp4) : transcription ElevenLabs environ 0,005 $, 1 requête Gemini (gemini-flash-lite-latest, 1 124 tokens), 6 photos Pixabay, 154 s de travail serveur au total (environ 2,6 s de serveur par seconde de vidéo). Serveur : 2 cœurs, 8 Go de RAM, un montage à la fois (file d'attente déjà dans le robot).
+- Coût d'API : environ 0,005 $ par vidéo de 45 s, soit moins d'un dollar pour 100 vidéos gratuites (selon le tarif de l'abonnement ElevenLabs ; le solde exact reste à relever sur elevenlabs.io avant et après un montage).
+- Limite réelle : le serveur. 100 vidéos demandées en même temps = environ 4,3 heures de calcul.
+- Décision : lancement gratuit d'une semaine, limité à environ 20 vidéos gratuites par jour au début, annoncer un délai d'attente aux clients.
+- À vérifier : quota gratuit journalier de Gemini Flash-Lite ; abonnement ElevenLabs (le plan gratuit est réservé à un usage non commercial) ; charge sur le serveur si Atlasaas tourne en même temps ; sous-titres sur phrases mixtes darija et français.
